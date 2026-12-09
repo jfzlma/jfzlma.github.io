@@ -97,6 +97,15 @@ general-purpose CV, and its content matches `cv.md`. Differences from the websit
 To make the PDF match the site exactly, regenerate it from career-ops after adding the Appium
 bullet to `cv.md`, then replace the file. Alternatively, print the site with Ctrl/Cmd+P.
 
+## 2026-12-09: refreshed the resume PDF
+
+`content/` (skills, experience, projects) was already in sync with the current `cv.md` — no
+drift since the 2026-11-04 sync. Only `public/resume/jafsal-m-a-resume.pdf` was stale (the 18 Oct
+base PDF). Replaced it with `career-ops/output/cv-jafsal-m-a-base-2026-12-05.pdf` (SHA-256
+`c25361781ccef0cb81529d934fdf5c4a52cfc3330a8872b2ca9fa96a0715cbdf`), the newest general-purpose
+base PDF, generated the same day `cv.md` was last edited. It still lacks the Appium bullet and the
+merged NiFi/Airflow wording, same as before — those remain site-only additions.
+
 ## 2026-11-04 sync
 
 `cv.md` was edited again (23 Oct → 4 Nov 2026). Diffed the new version against the content below

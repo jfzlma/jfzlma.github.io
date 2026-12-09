@@ -13,6 +13,7 @@ end: 2024-01
 - Built Appium crawlers that captured product-page screenshots and product data from 5-6 mobile apps on a LambdaTest virtual device across 10-12 locations, for client delivery
 - Designed and enforced automated verification pipelines and data quality checks to ensure correctness across extracted datasets
 - Operated distributed storage and messaging to support high-throughput workflows, using Elasticsearch, Cassandra, and RabbitMQ
+- Designed product and review schemas in Elasticsearch and Cassandra
 - Used Apache Spark (PySpark) for distributed data processing in the data pipelines
 - Automated operational workflows with Bash, Cron, and Jenkins, reducing manual failures and deployment errors
 - Mentored junior engineers and maintained system stability through proactive monitoring, debugging, and incident resolution
