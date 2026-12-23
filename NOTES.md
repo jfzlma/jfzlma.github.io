@@ -187,7 +187,5 @@ the "jafsal.dev review for the UAE job market" doc plus facts Jafsal confirmed: 
 - `description` in `profile.yml` is now its own field (it was the first sentence of the summary).
 - `public/resume/jafsal-m-a-resume.pdf` is this site printed to A4 from headless Chrome, with the
   +971 number added to the header for the PDF only. Regenerate it whenever `content/` changes.
-- `public/og.png` was remade with the new header.
+- `public/og.png` was remade with the same layout and the new header.
 - Availability is left off the site on purpose, because the current employer can read it.
-- Restyled as a plain black-on-white CV. Dark mode, web fonts, the terminal prompt, the footer and
-  the Contact section (a repeat of the header) were removed.

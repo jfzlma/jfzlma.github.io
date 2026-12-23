@@ -4,6 +4,7 @@ import Base from "../layouts/Base.astro";
 import Section from "../components/Section.astro";
 import Entry from "../components/Entry.astro";
 import ProjectCard from "../components/ProjectCard.astro";
+import ThemeToggle from "../components/ThemeToggle.astro";
 import { formatMonth, formatRange, displayUrl } from "../lib/format";
 
 const profile = (await getEntry("profile", "main"))!.data;
@@ -30,6 +31,10 @@ const title = `${profile.name} | ${profile.headline}, ${profile.location}`;
 
 <Base title={title} description={profile.description}>
   <header class="masthead">
+    <div class="masthead-bar">
+      <p class="prompt no-print" aria-hidden="true">~/{profile.handle} <span class="prompt-sign">$</span> whoami</p>
+      <ThemeToggle />
+    </div>
     <h1 class="name">{profile.name}</h1>
     <p class="headline">{profile.headline}</p>
     <p class="location">{profile.location}</p>
@@ -109,5 +114,28 @@ const title = `${profile.name} | ${profile.headline}, ${profile.location}`;
         </>
       )}
     </Section>
+
+    <Section id="contact" title="Contact">
+      <dl class="contact">
+        <div class="contact-row">
+          <dt>Email</dt>
+          <dd><a href={`mailto:${profile.email}`}>{profile.email}</a></dd>
+        </div>
+        {profile.links.map((link) => (
+          <div class="contact-row">
+            <dt>{link.label}</dt>
+            <dd><a href={link.url} rel="me noopener">{displayUrl(link.url)}</a></dd>
+          </div>
+        ))}
+        <div class="contact-row">
+          <dt>Location</dt>
+          <dd>{profile.location}</dd>
+        </div>
+      </dl>
+    </Section>
   </main>
+
+  <footer class="footer no-print">
+    <p>© {new Date().getFullYear()} {profile.name}</p>
+  </footer>
 </Base>
