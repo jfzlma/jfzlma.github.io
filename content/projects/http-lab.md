@@ -1,6 +1,6 @@
 ---
 title: http-lab
-description: A self-hosted lab for testing how API clients cope with slow, broken or rate-limited servers. The test suite enforces at least 85% coverage.
+description: A self-hosted server for testing how API clients handle slow, broken or rate-limited responses. The test run fails if coverage drops below 85%.
 stack: [Python, FastAPI, Redis, Docker]
 links:
   - label: GitHub

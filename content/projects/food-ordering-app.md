@@ -1,6 +1,6 @@
 ---
 title: Plato
-description: A live food-court ordering web app with one cart across several stalls, a token number and a live pickup estimate. I owned the UI, backend logic, data storage and deployment, using AI-assisted tooling.
+description: A web app for ordering at food courts. You order from several stalls in one cart, then get a token number and a live pickup estimate. I built and deployed all of it with AI-assisted tools.
 stack: [Firebase Studio, Antigravity]
 links:
   - label: theplato.in

@@ -6,8 +6,8 @@ start: 2021-04
 end: 2024-01
 ---
 
-- Architected Python and Go backend systems that processed millions of records daily
-- Built and ran the data collection behind live cross-retailer pricing pages and a brand insights dashboard covering competitor benchmarking, market trends and share of voice
-- Designed product and review schemas in Elasticsearch and Cassandra, with RabbitMQ for high-throughput messaging
+- Designed Python and Go backend systems that processed millions of records a day
+- Built and ran the data collection behind brand landing pages with live prices across retailers, and behind a brand dashboard showing competitor benchmarks, market trends and share of voice
+- Designed the product and review schemas in Elasticsearch and Cassandra, with RabbitMQ for messaging
 - Used Apache Spark (PySpark) for distributed data processing
-- Built automated data quality checks, and handled monitoring, debugging and incident resolution
+- Built automated data quality checks, and handled monitoring, debugging and incidents

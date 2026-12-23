@@ -95,7 +95,7 @@ edit the two lines at the top:
 
 ```css
 --accent-light: #0f766e;  /* used on the light background */
---accent-dark:  #5eead4;  /* used on the dark background */
+--accent-dark:  #7cc9bc;  /* used on the dark background */
 ```
 
 Keep at least 4.5:1 contrast against `--bg` (`#fbfbf9` light / `#121413` dark) for AA. The favicon

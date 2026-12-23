@@ -30,7 +30,7 @@ categories:
       - Data modelling
       - Schema evolution
       - RabbitMQ
-  - name: Data Quality & Governance
+  - name: Quality & Governance
     skills:
       - Automated validation
       - pytest

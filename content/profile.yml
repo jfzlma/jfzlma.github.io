@@ -7,14 +7,12 @@ email: jfzlma@gmail.com
 # Search-result and link-preview text.
 description: >-
   Senior Data Engineer and Technical Lead in Dubai. 8 years building Python ETL pipelines,
-  data models and automated data quality checks for trade compliance and e-commerce.
+  data models and data quality checks for trade compliance and e-commerce.
 summary: >-
-  I build the pipelines that turn messy external data into data a business can rely on. In
-  8 years I have worked on systems processing millions of records a day, and I lead engineers
-  as well as write the code. At PST.AG I led the Python tooling behind 200+ production projects,
-  mainly customs and HS code trade data across multiple countries plus legal and sanctions
-  data, with 1M+ records/pages processed daily. I am now also working on AI automation agents
-  using MCP.
+  I have spent 8 years building Python pipelines that collect, clean and check data. At PST.AG
+  I led the tooling behind 200+ production projects, mainly customs and HS code data from
+  multiple countries plus legal and sanctions data. Together they process 1M+ records/pages a
+  day. I have also led a team of 4 engineers, and I now work on AI automation agents using MCP.
 links:
   - label: LinkedIn
     url: https://www.linkedin.com/in/jfzlma/
