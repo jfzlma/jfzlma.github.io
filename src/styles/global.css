@@ -165,7 +165,7 @@ a:hover {
 
 .headline {
   margin-top: 0.5rem;
-  font-size: 1.05rem;
+  font-size: 1.125rem;
 }
 
 .location {
@@ -224,7 +224,7 @@ a:hover {
 }
 
 .plain-list {
-  padding-left: 1.1rem;
+  padding-left: 1.25rem;
 }
 
 /* Entry (jobs, degrees) and projects share the same header rhythm. */
@@ -261,7 +261,7 @@ a:hover {
 
 .entry-sub {
   color: var(--muted);
-  font-size: 0.95rem;
+  font-size: 0.9375rem;
 }
 
 .entry-org {
@@ -270,7 +270,7 @@ a:hover {
 
 .entry-body ul {
   margin-top: 0.5rem;
-  padding-left: 1.1rem;
+  padding-left: 1.25rem;
 }
 
 .entry-body li + li {

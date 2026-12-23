@@ -9,7 +9,7 @@ categories:
       - Java
       - C++
       - Bash
-  - name: Data Pipelines
+  - name: Data pipelines
     skills:
       - ETL/ELT
       - Apache Airflow
@@ -30,7 +30,7 @@ categories:
       - Data modelling
       - Schema evolution
       - RabbitMQ
-  - name: Quality & Governance
+  - name: Quality and governance
     skills:
       - Automated validation
       - pytest
@@ -39,7 +39,7 @@ categories:
       - Data contracts
       - OpenMetadata
       - Monitoring
-  - name: Cloud & Delivery
+  - name: Cloud and delivery
     skills:
       - Azure (IoT Hub, IoT Edge)
       - AWS (EC2, IoT Greengrass)
@@ -51,12 +51,12 @@ categories:
       - MCP (Model Context Protocol)
       - Hermes agent framework
       - Claude Code
-  - name: Currently Learning
+  - name: Currently learning
     skills:
       - Databricks
       - Azure Data Factory
       - Kubernetes
-  - name: Spoken Languages
+  - name: Spoken languages
     skills:
       - { name: English, level: Fluent }
       - { name: Malayalam, level: Native }
