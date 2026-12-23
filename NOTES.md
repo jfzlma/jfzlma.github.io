@@ -177,3 +177,15 @@ move to `jafsal.dev` too; `content/projects/curl-to-scrapy.md`'s live link and t
 in `career-ops/cv.md` were updated to `https://jafsal.dev/curl-to-scrapy/` accordingly. If a future
 project repo gets its own Pages site and should *not* inherit `jafsal.dev`, give that repo its own
 `CNAME` file pointing back at `jfzlma.github.io` to opt out of the cascade.
+
+## 2026-12-23: rewrote the content for the UAE job market
+
+Supersedes the headline, project count, project list and skills decisions above. Copy comes from
+the "jafsal.dev review for the UAE job market" doc plus facts Jafsal confirmed: 200+ projects,
+1M+ records/pages daily (exact figure unknown, don't refine it), and Airflow, now Dagster.
+
+- `description` in `profile.yml` is now its own field (it was the first sentence of the summary).
+- `public/resume/jafsal-m-a-resume.pdf` is this site printed to A4 from headless Chrome, with the
+  +971 number added to the header for the PDF only. Regenerate it whenever `content/` changes.
+- `public/og.png` was remade with the same layout and the new header.
+- Availability is left off the site on purpose, because the current employer can read it.

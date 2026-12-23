@@ -1,6 +1,6 @@
 ---
 title: curl-to-scrapy
-description: Built and hosted a free, open-source curl-to-Scrapy converter that turns a curl command into runnable Scrapy code (scrapy shell snippet, spider, curl_cffi check script) entirely in-browser.
+description: A free, open-source browser tool that turns a copied curl command into working Python code. Nothing pasted into it leaves the browser.
 stack: [JavaScript]
 links:
   - label: GitHub

@@ -26,11 +26,10 @@ const projects = (await getCollection("projects")).sort(
     a.data.title.localeCompare(b.data.title),
 );
 
-const title = `${profile.name} — ${profile.headline}`;
-const description = profile.summary.split(/(?<=\.)\s/)[0];
+const title = `${profile.name} | ${profile.headline}, ${profile.location}`;
 ---
 
-<Base title={title} description={description}>
+<Base title={title} description={profile.description}>
   <header class="masthead">
     <div class="masthead-bar">
       <p class="prompt no-print" aria-hidden="true">~/{profile.handle} <span class="prompt-sign">$</span> whoami</p>

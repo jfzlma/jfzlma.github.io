@@ -1,7 +1,7 @@
 ---
 title: crawlops
-description: Self-hosted, container-native operations tool for Scrapy — deploys crawls as isolated containers, inspects logs and Scrapy stats, and schedules cron or one-time runs (personal side project, MVP).
-stack: [FastAPI, Python, React, TypeScript, Vite, PostgreSQL, Docker Compose]
+description: A self-hosted tool that deploys, schedules and monitors data collection jobs in isolated containers. Early version (MVP).
+stack: [FastAPI, PostgreSQL, React, TypeScript, Docker]
 links:
   - label: GitHub
     url: https://github.com/jfzlma/crawlops

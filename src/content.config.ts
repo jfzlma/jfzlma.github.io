@@ -21,6 +21,7 @@ const profile = defineCollection({
     location: z.string().min(1),
     handle: z.string().regex(/^[a-z0-9-]+$/, "Lowercase letters, digits and dashes only"),
     email: z.email(),
+    description: z.string().min(1),
     summary: z.string().min(1),
     links: z.array(link).default([]),
     resume: z.string().startsWith("/").optional(),

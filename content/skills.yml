@@ -3,120 +3,60 @@
 categories:
   - name: Languages
     skills:
-      - { name: Python, level: Advanced }
+      - Python
       - SQL
-      - Golang
+      - Go
       - Java
       - C++
       - Bash
-  - name: Data Ingestion & ETL
+  - name: Data Pipelines
     skills:
-      - ETL/ELT workflows
-      - Apache NiFi
+      - ETL/ELT
       - Apache Airflow
+      - Dagster
+      - Apache NiFi
       - Apache Spark (PySpark)
-      - Large-scale ingestion pipelines
-      - Workflow orchestration
-      - Multi-source data acquisition
-      - API reverse-engineering
-      - Android app reverse-engineering
-      - Scrapy spiders
-      - Scrapyd
-      - Web crawling
-  - name: Anti-bot & Scraping Resilience
-    skills:
-      - Anti-bot countermeasures
-      - Browser fingerprinting
-      - Headless-browser evasion
-      - CAPTCHA bypass
-      - User-agent rotation
-      - Rate-limit handling
-      - Proxy rotation and tunnelling
-      - Dynamic (JavaScript-rendered) content
-  - name: Web & Parsing
-    skills:
-      - Scrapy
-      - BeautifulSoup
-      - Selenium
-      - Playwright
-      - Appium
-      - curl_cffi
-      - HTML
-      - JavaScript
-      - XPath
-      - CSS selectors
-      - Regular expressions
       - pandas
-      - RESTful APIs
-      - GraphQL APIs
-  - name: Traffic Analysis & API Tooling
+      - REST and GraphQL API integration
+      - Web data extraction (Scrapy, Playwright)
+  - name: Databases
     skills:
-      - Fiddler
-      - mitmproxy
-      - Burp Suite
-      - Postman
-      - HTTPie
-      - BrowserStack
-      - LambdaTest
-  - name: Agentic AI
-    skills:
-      - Hermes Agent framework
-      - MCP (Model Context Protocol)
-      - Automation agents
-  - name: Big Data & Storage
-    skills:
-      - Distributed storage
-      - Partitioning
-      - Indexing
-      - Schema evolution
+      - PostgreSQL
+      - MySQL
       - Elasticsearch
       - Cassandra
       - ArangoDB
-      - PostgreSQL
-      - MySQL
       - MongoDB
+      - Data modelling
+      - Schema evolution
       - RabbitMQ
-      - Time-series databases
-  - name: Infrastructure & DataOps
+  - name: Data Quality & Governance
     skills:
-      - Docker
-      - Linux
-      - CI/CD (GitLab, GitHub Actions, Jenkins, Azure DevOps Pipelines)
-      - Git
-      - Cron
-      - Jira
-  - name: Cloud & Platforms
-    skills:
-      - Azure
-      - Azure IoT Hub
-      - Azure IoT Edge
-      - AWS (EC2, IoT Greengrass)
-      - Firebase
-  - name: Data Governance
-    skills:
+      - Automated validation
+      - pytest
+      - BDD
       - Data lineage
       - Data contracts
-      - Scenario-based validation (BDD)
-      - QA
-      - PII/compliance
-      - Logging & fault analysis
-  - name: Methodologies
+      - OpenMetadata
+      - Monitoring
+  - name: Cloud & Delivery
     skills:
-      - Agile/Scrum
-      - BDD
-      - System design
-      - Code reviews
-      - Architecture documentation
-      - Training sessions
-      - Project planning & execution
-  - name: Actively Learning
+      - Azure (IoT Hub, IoT Edge)
+      - AWS (EC2, IoT Greengrass)
+      - Docker
+      - Linux
+      - CI/CD (GitLab, GitHub Actions, Jenkins, Azure DevOps)
+  - name: AI
     skills:
-      - Databricks (Delta Lake, Unity Catalog)
-      - Medallion architecture (bronze/silver/gold)
+      - MCP (Model Context Protocol)
+      - Hermes agent framework
+      - Claude Code
+  - name: Currently Learning
+    skills:
+      - Databricks
       - Azure Data Factory
       - Kubernetes
   - name: Spoken Languages
     skills:
       - { name: English, level: Fluent }
       - { name: Malayalam, level: Native }
-      - { name: Tamil, level: Beginner }
