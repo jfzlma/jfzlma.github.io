@@ -88,27 +88,11 @@ start: 2026-11
 
 Roles sort newest first by `start`.
 
-## Changing the accent color
+## Look and print
 
-The palette is monochrome plus one accent. In [`src/styles/global.css`](./src/styles/global.css),
-edit the two lines at the top:
-
-```css
---accent-light: #0f766e;  /* used on the light background */
---accent-dark:  #5eead4;  /* used on the dark background */
-```
-
-Keep at least 4.5:1 contrast against `--bg` (`#fbfbf9` light / `#121413` dark) for AA. The favicon
-(`public/favicon.svg`) and Open Graph image (`public/og.png`) use the dark-mode accent too. Update
-them if you want them to match.
-
-## Theme and print
-
-- Light/dark follows `prefers-color-scheme`. The `◐` button in the header overrides it and
-  remembers the choice in `localStorage`.
-- `Ctrl/Cmd + P` prints a plain black-on-white CV (two pages on A4 or US Letter). The theme toggle,
-  terminal prompt and PDF link are hidden. The contact section is dropped because the header
-  already has those details.
+- A plain black-on-white, single-column CV in a serif system font. No dark mode, web fonts or
+  scripts. All styles are in [`src/styles/global.css`](./src/styles/global.css).
+- `Ctrl/Cmd + P` prints an A4 CV without the PDF link.
 
 ## Deploying
 
@@ -156,9 +140,9 @@ and add a `SITE_URL` environment variable. Or from the CLI:
 content/                 data only. Edit these.
 src/content.config.ts    Zod schemas for every content file
 src/lib/yaml-loader.ts   loads single YAML docs; fails the build on syntax errors
-src/components/          Section, Entry, TagList, ProjectCard, ThemeToggle
+src/components/          Section, Entry, TagList, ProjectCard
 src/pages/index.astro    page assembly + sorting
-src/styles/global.css    tokens, layout, print stylesheet
+src/styles/global.css    layout, print stylesheet
 public/                  favicon, OG image, resume PDF
 ```
 
@@ -168,7 +152,6 @@ public/                  favicon, OG image, resume PDF
 | --- | --- |
 | `astro` | Static site generator. Content collections give typed, Zod-validated Markdown/YAML, and the page ships no framework JS. Zod comes with Astro (`astro/zod`). |
 | `yaml` | Parses the single-document YAML files. Astro's built-in `file()` loader logs YAML syntax errors without failing the build, so a small custom loader uses this instead. Astro already depends on it, so it adds no new code to the install. |
-| `@fontsource/jetbrains-mono`, `@fontsource/ibm-plex-sans` | Self-hosted fonts (Latin subset, two weights each). No Google Fonts request and no third-party tracking. |
 | `@astrojs/check`, `typescript`, `@types/node` (dev) | `astro check` type-checks `.astro` and `.ts` files as part of `npm run build`. |
 
 No UI library, CMS, database or analytics.
