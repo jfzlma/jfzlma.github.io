@@ -17,8 +17,14 @@ categories:
       - Apache NiFi
       - Apache Spark (PySpark)
       - pandas
-      - REST and GraphQL API integration
       - Web data extraction (Scrapy, Playwright)
+  - name: Microservices
+    skills:
+      - Independent crawling, proxy, transformation and file-linking services
+      - REST and GraphQL API integration
+      - RabbitMQ
+      - Distributed systems
+      - Scrapyd and ScrapydWeb
   - name: Databases
     skills:
       - PostgreSQL
@@ -29,7 +35,6 @@ categories:
       - MongoDB
       - Data modelling
       - Schema evolution
-      - RabbitMQ
   - name: Quality and governance
     skills:
       - Automated validation
@@ -38,7 +43,7 @@ categories:
       - Data lineage
       - Data contracts
       - OpenMetadata
-      - Monitoring
+      - Monitoring (Grafana, Prometheus)
   - name: Cloud and delivery
     skills:
       - Azure (IoT Hub, IoT Edge)

@@ -189,3 +189,11 @@ the "jafsal.dev review for the UAE job market" doc plus facts Jafsal confirmed: 
   +971 number added to the header for the PDF only. Regenerate it whenever `content/` changes.
 - `public/og.png` was remade with the same layout and the new header.
 - Availability is left off the site on purpose, because the current employer can read it.
+
+## 2027-01-02: added microservices experience
+
+- Wording follows the base UAE CV. The crawler-to-ETL platform ran as independent services at both
+  PST.AG and Shopalyst. The sources don't say which service was built where, so the bullets say
+  "worked on" rather than "built".
+- New "Microservices" skills category. REST and GraphQL API integration and RabbitMQ moved into it.
+- Regenerated `public/resume/jafsal-m-a-resume.pdf` from the site, with the current +971 number.
