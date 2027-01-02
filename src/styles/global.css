@@ -8,7 +8,7 @@
 
   --font-mono: "JetBrains Mono", ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
   --font-body: "IBM Plex Sans", system-ui, -apple-system, "Segoe UI", sans-serif;
-  --measure: 45rem; /* ~720px */
+  --measure: 50rem; /* ~800px */
 
   --bg: #fbfbf9;
   --fg: #1b1c1b;
@@ -202,9 +202,9 @@ a:hover {
 
 .section-title {
   font-family: var(--font-mono);
-  font-size: 0.8rem;
+  font-size: 1rem;
   font-weight: 600;
-  color: var(--muted);
+  color: var(--fg);
   padding-bottom: 0.5rem;
   margin-bottom: 1rem;
   border-bottom: 1px solid var(--rule);
@@ -297,7 +297,7 @@ a:hover {
 
 .tag {
   font-family: var(--font-mono);
-  font-size: 0.7rem;
+  font-size: 0.75rem;
   line-height: 1.5;
   padding: 0.125rem 0.5rem;
   border-radius: 4px;
@@ -309,11 +309,16 @@ a:hover {
   display: flex;
   flex-wrap: wrap;
   gap: 0.25rem 1rem;
-  margin-top: 0.5rem;
+  margin-top: 0.25rem;
   padding: 0;
   list-style: none;
   font-family: var(--font-mono);
   font-size: 0.8rem;
+}
+
+.project-links a {
+  display: inline-block;
+  padding: 0.25rem 0;
 }
 
 .project-links a::after {
@@ -324,7 +329,7 @@ a:hover {
 .skill-row,
 .contact-row {
   display: grid;
-  grid-template-columns: 10rem 1fr;
+  grid-template-columns: 11rem 1fr;
   gap: 0.25rem 1.25rem;
 }
 

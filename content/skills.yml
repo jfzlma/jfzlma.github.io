@@ -16,6 +16,7 @@ categories:
       - Dagster
       - Apache NiFi
       - Apache Spark (PySpark)
+      - RabbitMQ
       - pandas
       - Web data extraction (Scrapy, Playwright)
   - name: Microservices
